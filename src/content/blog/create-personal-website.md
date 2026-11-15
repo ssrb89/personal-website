@@ -1,6 +1,6 @@
 ---
-title: "How I Built and Launched My Personal Website: A Step-by-Step Guide for Beginners"
-# description: "Understanding the container runtime stack."
+title: "How I Built and Launched My Personal Website: "
+description: "A Step-by-Step Guide for Beginners"
 pubDate: 2026-11-15
 tags:
   - Docker
